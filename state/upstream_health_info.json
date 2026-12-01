@@ -1,7 +1,7 @@
 {
   "info": {
-    "consecutive_failures": 1,
-    "last_failure_at": "2026-12-01T09:45:53.993Z",
-    "last_reason": "シティリーグ: page.evaluate: Execution context was destroyed, most likely because of a navigation. / その他大会: page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    "consecutive_failures": 2,
+    "last_failure_at": "2026-12-01T09:48:07.057Z",
+    "last_reason": "その他大会: Cloudflare の関門を抜けられませんでした (https://players.pokemon-card.com/event_search?event_type%5B%5D=3%3A7&order=1&accepting=false&offset=0)"
   }
 }
