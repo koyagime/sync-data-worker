@@ -1,7 +1,7 @@
 {
   "info": {
     "consecutive_failures": 1,
-    "last_failure_at": "2026-12-01T10:54:19.930Z",
-    "last_reason": "シティリーグ: Fetch failed (https://players.pokemon-card.com/event_search?event_type%5B%5D=3%3A2&order=1&accepting=true&offset=80): HTTP 502  / その他大会: Fetch failed (https://players.pokemon-card.com/event_search?event_type%5B%5D=3%3A7&order=1&accepting=true&offset=0): HTTP 502 "
+    "last_failure_at": "2026-12-01T10:56:16.045Z",
+    "last_reason": "公式の総数を取りに行けなかった: Fetch failed (https://players.pokemon-card.com/event_search?order=1&accepting=false&offset=0): HTTP 502 "
   }
 }
