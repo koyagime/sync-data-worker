@@ -326,17 +326,17 @@
       "f": 246
     },
     "last_full_scan": 1796356759,
-    "scan_started_at": 0
+    "scan_started_at": 1796356964
   },
   "other_events": {
-    "last_inactive_fetch": 1796327220,
+    "last_inactive_fetch": 1796357235,
     "known_ids": [],
-    "last_success": 1796354773,
+    "last_success": 1796357235,
     "counts": {
       "t": 0,
       "f": 0
     },
-    "last_full_scan": 1796354773,
-    "scan_started_at": 1796356759
+    "last_full_scan": 1796357235,
+    "scan_started_at": 0
   }
 }
