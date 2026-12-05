@@ -286,23 +286,23 @@
       "1322:2004690",
       "1322:2003960"
     ],
-    "last_success": 1796495525,
+    "last_success": 1796495707,
     "counts": {
       "t": 4,
       "f": 246
     },
-    "last_full_scan": 1796495525,
+    "last_full_scan": 1796495707,
     "scan_started_at": 0
   },
   "other_events": {
     "last_inactive_fetch": 1796475859,
     "known_ids": [],
-    "last_success": 1796493888,
+    "last_success": 1796495707,
     "counts": {
       "t": 0,
       "f": 0
     },
-    "last_full_scan": 1796493888,
+    "last_full_scan": 1796495707,
     "scan_started_at": 0
   }
 }
