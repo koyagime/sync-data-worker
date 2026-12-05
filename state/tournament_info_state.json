@@ -308,12 +308,12 @@
   "other_events": {
     "last_inactive_fetch": 1796446729,
     "known_ids": [],
-    "last_success": 1796469941,
+    "last_success": 1796471970,
     "counts": {
       "t": 0,
       "f": 0
     },
-    "last_full_scan": 1796469941,
+    "last_full_scan": 1796471970,
     "scan_started_at": 0
   }
 }
