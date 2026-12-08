@@ -1,6 +1,7 @@
 {
   "info": {
-    "consecutive_failures": 0,
-    "last_ok_at": "2026-12-08T11:17:32.382Z"
+    "consecutive_failures": 1,
+    "last_failure_at": "2026-12-08T11:18:43.952Z",
+    "last_reason": "公式の総数を取りに行けなかった: Cloudflare の関門を抜けられませんでした (https://players.pokemon-card.com/event_search?order=1&accepting=false&offset=0)"
   }
 }
