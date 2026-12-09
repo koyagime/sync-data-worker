@@ -228,12 +228,12 @@
       "1322:2005024",
       "1322:2003960"
     ],
-    "last_success": 1796817830,
+    "last_success": 1796818014,
     "counts": {
       "t": 4,
       "f": 246
     },
-    "last_full_scan": 1796817830,
+    "last_full_scan": 1796818014,
     "scan_started_at": 0
   },
   "other_events": {
