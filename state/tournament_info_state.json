@@ -233,13 +233,13 @@
       "1322:2005024",
       "1322:2003960"
     ],
-    "last_success": 1796886494,
+    "last_success": 1796886853,
     "counts": {
       "t": 4,
       "f": 246
     },
-    "last_full_scan": 1796886494,
-    "scan_started_at": 1796886699
+    "last_full_scan": 1796886853,
+    "scan_started_at": 0
   },
   "other_events": {
     "last_inactive_fetch": 1796860597,
