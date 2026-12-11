@@ -2,9 +2,15 @@ name: Player Rank Sync
 
 on:
   schedule:
-    # Run every hour at 00 minutes
-    - cron: '0 * * * *'
+    # 毎時37分（2026-12-11: 前は毎時0分。GitHub の schedule は毎時0分が混み、遅れる・飛ぶ。
+    #   実測で 12/05〜12/10 は1日2回しか動かず、12/10 20:05 の失敗のあと 14 時間1回も動かなかった
+    #   → ポケミミの「生きている印」が24時間を越えて止まった知らせが出た。混まない分へずらす）
+    - cron: '37 * * * *'
   workflow_dispatch:
+  # 外部の cron サービス(cron-job.org)から叩いて起こすための口（2026-12-11 追加・result.yml の run-result と同じ形）。
+  # ⚠ 外から叩く登録はまだ無い。上の schedule だけで動く。
+  repository_dispatch:
+    types: [run-rank]
 
 jobs:
   run-rank:
