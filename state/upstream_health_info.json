@@ -1,6 +1,7 @@
 {
   "info": {
-    "consecutive_failures": 0,
-    "last_ok_at": "2026-12-11T23:42:56.885Z"
+    "consecutive_failures": 1,
+    "last_failure_at": "2026-12-11T23:43:03.291Z",
+    "last_reason": "その他大会: page.evaluate: Execution context was destroyed, most likely because of a navigation."
   }
 }
