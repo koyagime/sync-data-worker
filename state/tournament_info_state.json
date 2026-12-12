@@ -42,7 +42,6 @@
       "1322:2004114",
       "1322:2003833",
       "1322:2006439",
-      "1322:2003986",
       "1322:2003835",
       "1322:2004238",
       "1322:2003842",
@@ -852,23 +851,23 @@
       "1358:2052992",
       "1358:2051301"
     ],
-    "last_success": 1797109332,
+    "last_success": 1797110246,
     "counts": {
       "t": 4,
       "f": 246
     },
-    "last_full_scan": 1797109332,
-    "scan_started_at": 1797110060
+    "last_full_scan": 1797110246,
+    "scan_started_at": 0
   },
   "other_events": {
     "last_inactive_fetch": 1797096755,
     "known_ids": [],
-    "last_success": 1797107625,
+    "last_success": 1797110246,
     "counts": {
       "t": 0,
       "f": 0
     },
-    "last_full_scan": 1797107625,
+    "last_full_scan": 1797110246,
     "scan_started_at": 0
   }
 }
