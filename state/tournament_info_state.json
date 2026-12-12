@@ -854,13 +854,13 @@
       "1358:2052992",
       "1358:2051301"
     ],
-    "last_success": 1797081252,
+    "last_success": 1797081069,
     "counts": {
       "t": 4,
       "f": 246
     },
-    "last_full_scan": 1797081252,
-    "scan_started_at": 0
+    "last_full_scan": 1797081069,
+    "scan_started_at": 1797081442
   },
   "other_events": {
     "last_inactive_fetch": 1797066672,
