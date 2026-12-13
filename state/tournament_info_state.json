@@ -1,6 +1,6 @@
 {
   "city_league": {
-    "last_inactive_fetch": 1797127873,
+    "last_inactive_fetch": 1797098868,
     "known_ids": [
       "1322:2004060",
       "1322:2004019",
@@ -821,13 +821,13 @@
       "1358:2052992",
       "1358:2051301"
     ],
-    "last_success": 1797127873,
+    "last_success": 1797127304,
     "counts": {
       "t": 4,
       "f": 246
     },
-    "last_full_scan": 1797127873,
-    "scan_started_at": 0
+    "last_full_scan": 1797127304,
+    "scan_started_at": 1797128050
   },
   "other_events": {
     "last_inactive_fetch": 1797126976,
