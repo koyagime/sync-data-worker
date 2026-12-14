@@ -222,7 +222,6 @@
       "1358:2054835",
       "1358:2060399",
       "1358:2056736",
-      "1358:2056736",
       "1358:2045655",
       "1358:2053839",
       "1358:2045120",
@@ -808,23 +807,23 @@
       "1358:2052992",
       "1358:2051301"
     ],
-    "last_success": 1797221478,
+    "last_success": 1797221294,
     "counts": {
       "t": 4,
       "f": 246
     },
-    "last_full_scan": 1797221478,
-    "scan_started_at": 0
+    "last_full_scan": 1797221294,
+    "scan_started_at": 1797221635
   },
   "other_events": {
     "last_inactive_fetch": 1797217505,
     "known_ids": [],
-    "last_success": 1797221478,
+    "last_success": 1797221294,
     "counts": {
       "t": 0,
       "f": 0
     },
-    "last_full_scan": 1797221478,
+    "last_full_scan": 1797221294,
     "scan_started_at": 0
   }
 }
