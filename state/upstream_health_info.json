@@ -1,6 +1,7 @@
 {
   "info": {
-    "consecutive_failures": 0,
-    "last_ok_at": "2026-12-15T19:44:06.905Z"
+    "consecutive_failures": 3,
+    "last_failure_at": "2026-12-15T19:45:56.719Z",
+    "last_reason": "シティリーグ: page.evaluate: Execution context was destroyed, most likely because of a navigation"
   }
 }
