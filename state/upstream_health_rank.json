@@ -1,6 +1,7 @@
 {
   "rank": {
-    "consecutive_failures": 0,
-    "last_ok_at": "2026-12-15T16:40:12.054Z"
+    "consecutive_failures": 1,
+    "last_failure_at": "2026-12-15T17:39:34.475Z",
+    "last_reason": "全リーグで取り込みに失敗しました: マスター(master): Cloudflare の関門を抜けられませんでした (https://players.pokemon-card.com/get_player_ranking?league=master&offset=15660&pageNo=784) / シニア(senior): Cloudflare の関門を抜けられませんでした (https://players.pokemon-card.com/get_player_ranking?league=senior&offset=0&pageNo=1) / ジュニア(junior): Cloudfl"
   }
 }
