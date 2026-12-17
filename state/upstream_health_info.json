@@ -1,7 +1,6 @@
 {
   "info": {
-    "consecutive_failures": 1,
-    "last_failure_at": "2026-12-17T16:16:28.530Z",
-    "last_reason": "シティリーグ: timeout of 60000ms exceeded"
+    "consecutive_failures": 0,
+    "last_ok_at": "2026-12-17T16:17:39.365Z"
   }
 }
