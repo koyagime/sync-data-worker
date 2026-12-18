@@ -816,13 +816,13 @@
       "1358:2052992",
       "1358:2051301"
     ],
-    "last_success": 1797615158,
+    "last_success": 1797614957,
     "counts": {
       "t": 4,
       "f": 246
     },
-    "last_full_scan": 1797615158,
-    "scan_started_at": 0
+    "last_full_scan": 1797614957,
+    "scan_started_at": 1797615315
   },
   "other_events": {
     "last_inactive_fetch": 1797608386,
