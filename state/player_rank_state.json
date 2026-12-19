@@ -8,7 +8,7 @@
   },
   "senior": {
     "offset": 1200,
-    "cycle_started_at": "2026-12-19 01:38:25",
+    "cycle_started_at": "2026-12-19 01:38:41",
     "cycle_pages": 60,
     "last_completed_at": "2026-12-19 00:37:38",
     "last_cycle_total": 2668
@@ -17,7 +17,7 @@
     "offset": 0,
     "cycle_started_at": null,
     "cycle_pages": 0,
-    "last_completed_at": "2026-12-19 01:38:25",
+    "last_completed_at": "2026-12-19 01:38:41",
     "last_cycle_total": 1886
   }
 }
