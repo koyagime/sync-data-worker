@@ -97,13 +97,13 @@
       "1322:2004751",
       "1322:2003960"
     ],
-    "last_success": 1797885607,
+    "last_success": 1797886214,
     "counts": {
       "t": 4,
       "f": 246
     },
-    "last_full_scan": 1797885607,
-    "scan_started_at": 1797885881
+    "last_full_scan": 1797886214,
+    "scan_started_at": 0
   },
   "other_events": {
     "last_inactive_fetch": 1797875890,
