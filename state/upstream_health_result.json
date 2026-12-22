@@ -1,6 +1,7 @@
 {
   "result": {
-    "consecutive_failures": 0,
-    "last_ok_at": "2026-12-22T20:47:23.746Z"
+    "consecutive_failures": 1,
+    "last_failure_at": "2026-12-22T21:17:17.423Z",
+    "last_reason": "timeout of 60000ms exceeded"
   }
 }
