@@ -63,9 +63,10 @@ function isTransient(err) {
  *   選手の名前に入る記号（< > ' ; ( ) * | ` &）が、攻撃の文字列に見えたと考えられる。
  * → これらを JSON の \uXXXX の形にする。PHP の json_decode で元の文字に戻るので、中身は変わらない。
  *   ⚠ どれも JSON の文字列の中にしか出ない記号（数や区切りには使われない）なので、形を壊さない。
+ * 2026-12-24: 選手名の「〜=3」（文字のあとに =数字）で同じ 403 が続き、結果の保存が 15:30 から止まった → = # % も加えた。
  */
 function wafSafeJson(obj) {
-  return JSON.stringify(obj).replace(/[<>'&;()*|`]/g, (c) => '\\u' + c.charCodeAt(0).toString(16).padStart(4, '0'));
+  return JSON.stringify(obj).replace(/[<>'&;()*|`=#%]/g, (c) => '\\u' + c.charCodeAt(0).toString(16).padStart(4, '0'));
 }
 
 async function postApiSync(action, payload) {
@@ -130,6 +131,36 @@ async function postApiSync(action, payload) {
   }
 }
 
+/** 受け口の手前（サーバーの門番）で止められた 403 か。受け口自身の 403（鍵ちがい）は JSON で返るので分けられる。 */
+function isGateBlocked(err) {
+  const res = err && err.response;
+  return !!res && res.status === 403 && typeof res.data === 'string' && /<html/i.test(res.data);
+}
+
+/**
+ * 行の束を送る。門番に止められたら半分に割って送り直し、止まる1行だけを残す（2026-12-24）。
+ * ⚠ 以前は1行が引っかかると、その回の全員ぶんが保存されず、次の回もその次の回も同じ所で落ちた。
+ * ⚠ 残った行は黙って捨てない。blocked に入れて返し、呼び出し側が最後に失敗として知らせる。
+ * @param {Array<{kind:'players'|'decks', row:object}>} items
+ * @param {(res:object)=>void} onSaved 送れた束ごとの返事
+ * @returns {Promise<Array<{kind:string,row:object}>>} 止められた行
+ */
+async function postRowsSplitting(action, items, onSaved) {
+  if (items.length === 0) return [];
+  const pick = (kind) => items.filter((x) => x.kind === kind).map((x) => x.row);
+  try {
+    onSaved(await postApiSync(action, { players: pick('players'), decks: pick('decks') }));
+    return [];
+  } catch (err) {
+    if (!isGateBlocked(err)) throw err;
+    if (items.length === 1) return items;
+    const mid = Math.ceil(items.length / 2);
+    const left = await postRowsSplitting(action, items.slice(0, mid), onSaved);
+    const right = await postRowsSplitting(action, items.slice(mid), onSaved);
+    return [...left, ...right];
+  }
+}
+
 /** 読むだけの口を叩く（未取得の一覧をもらう）。失敗しても本体を止めない。 */
 async function fetchBacklog(action, params = {}) {
   try {
@@ -152,6 +183,8 @@ module.exports = {
   getPool,
   postApiSync,
   wafSafeJson,
+  isGateBlocked,
+  postRowsSplitting,
   fetchBacklog,
   closePool
 };

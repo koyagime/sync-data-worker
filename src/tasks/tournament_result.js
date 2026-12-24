@@ -1,6 +1,6 @@
 const crypto = require('crypto');
 const { fetchJsonInBrowser, fetchHtmlInBrowser } = require('../browser');
-const { postApiSync, fetchBacklog } = require('../db');
+const { postRowsSplitting, fetchBacklog } = require('../db');
 const { notifyResults } = require('../app_push');
 const { readResultFeed } = require('../upstream_check');
 
@@ -311,27 +311,36 @@ async function runTournamentResultTask() {
   let totalPlayersSaved = 0;
   let totalDecksSaved = 0;
   const newResults = [];
+  const blockedRows = [];
 
   for (let i = 0; i < Math.max(allPlayersToSave.length, decksToSave.length); i += BATCH_SIZE) {
     const playerBatch = allPlayersToSave.slice(i, i + BATCH_SIZE);
     const deckBatch = decksToSave.slice(i, i + BATCH_SIZE);
 
-    if (playerBatch.length > 0 || deckBatch.length > 0) {
-      const res = await postApiSync('result', {
-        players: playerBatch,
-        decks: deckBatch
-      });
+    const items = [
+      ...playerBatch.map((row) => ({ kind: 'players', row })),
+      ...deckBatch.map((row) => ({ kind: 'decks', row }))
+    ];
+    const stopped = await postRowsSplitting('result', items, (res) => {
       totalPlayersSaved += (res.players_saved || 0);
       totalDecksSaved += (res.decks_saved || 0);
       /* 新しく入った結果だけ受け口が返す（2026-10-20）。プレイヤーIDを登録したアプリに「結果が出ました」 */
       if (res && Array.isArray(res.new_results)) newResults.push(...res.new_results);
-    }
+    });
+    blockedRows.push(...stopped);
   }
   if (newResults.length > 0) {
     await notifyResults(newResults);
   }
 
   logger.info(`Saved ${totalPlayersSaved} players and ${totalDecksSaved} decks to DB.`);
+  if (blockedRows.length > 0) {
+    /* 残りは保存できている。止められた行は自力で治らないので、どの行かを書いて失敗として知らせる */
+    const where = blockedRows.map(({ kind, row }) => (kind === 'players'
+      ? `大会 ${row.event_holding_id} の ${row.rank}位`
+      : `デッキ ${row.deck_id}`));
+    throw new Error(`サーバーの門番に止められた行が ${blockedRows.length} 件: ${where.slice(0, 20).join(' / ')}`);
+  }
   logger.info('--- Tournament Result & Deck Import Task Completed ---');
 
   return { feedFailed, feedTotal, feedReason, detail: feedFailed ? '' : `結果の出た大会 ${feedTotal}件・今回保存 ${totalPlayersSaved}人` };
