@@ -1,6 +1,7 @@
 {
   "rank": {
-    "consecutive_failures": 0,
-    "last_ok_at": "2026-12-25T10:40:42.391Z"
+    "consecutive_failures": 1,
+    "last_failure_at": "2026-12-25T11:37:38.782Z",
+    "last_reason": "全リーグで取り込みに失敗しました: マスター(master): Fetch failed (https://players.pokemon-card.com/get_player_ranking?league=master&offset=14400&pageNo=721): HTTP 502  / シニア(senior): Fetch failed (https://players.pokemon-card.com/get_player_ranking?league=senior&offset=2400&pageNo=121): HTTP 502  / ジュニア(junior): Fetch "
   }
 }
