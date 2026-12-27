@@ -1,15 +1,15 @@
 {
   "master": {
-    "offset": 20400,
-    "cycle_started_at": "2026-12-26 08:59:28",
-    "cycle_pages": 1020,
-    "last_completed_at": "2026-12-26 08:37:36",
-    "last_cycle_total": 20509
+    "offset": 0,
+    "cycle_started_at": null,
+    "cycle_pages": 0,
+    "last_completed_at": "2026-12-27 00:37:38",
+    "last_cycle_total": 20707
   },
   "senior": {
-    "offset": 1200,
+    "offset": 2400,
     "cycle_started_at": "2026-12-26 23:58:40",
-    "cycle_pages": 60,
+    "cycle_pages": 120,
     "last_completed_at": "2026-12-26 23:37:36",
     "last_cycle_total": 2851
   },
