@@ -8,14 +8,14 @@
   },
   "senior": {
     "offset": 1200,
-    "cycle_started_at": "2026-12-31 15:38:07",
+    "cycle_started_at": "2026-12-31 15:41:31",
     "cycle_pages": 60,
     "last_completed_at": "2026-12-31 14:37:37",
     "last_cycle_total": 2936
   },
   "junior": {
     "offset": 1200,
-    "cycle_started_at": "2026-12-31 15:38:07",
+    "cycle_started_at": "2026-12-31 15:41:31",
     "cycle_pages": 60,
     "last_completed_at": "2026-12-31 14:37:37",
     "last_cycle_total": 2006
