@@ -1,22 +1,22 @@
 {
   "master": {
-    "offset": 13200,
+    "offset": 14400,
     "cycle_started_at": "2026-12-31 03:37:40",
-    "cycle_pages": 660,
+    "cycle_pages": 720,
     "last_completed_at": "2026-12-31 02:38:08",
     "last_cycle_total": 21159
   },
   "senior": {
-    "offset": 1200,
+    "offset": 2400,
     "cycle_started_at": "2026-12-31 12:37:44",
-    "cycle_pages": 60,
+    "cycle_pages": 120,
     "last_completed_at": "2026-12-31 11:37:39",
     "last_cycle_total": 2936
   },
   "junior": {
-    "offset": 0,
-    "cycle_started_at": null,
-    "cycle_pages": 0,
+    "offset": 1200,
+    "cycle_started_at": "2026-12-31 13:38:13",
+    "cycle_pages": 60,
     "last_completed_at": "2026-12-31 12:37:44",
     "last_cycle_total": 2006
   }
