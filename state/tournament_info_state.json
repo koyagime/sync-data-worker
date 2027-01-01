@@ -51,12 +51,12 @@
       "1322:2004487",
       "1322:2004751"
     ],
-    "last_success": 1798765688,
+    "last_success": 1798765836,
     "counts": {
       "t": 4,
       "f": 246
     },
-    "last_full_scan": 1798765688,
+    "last_full_scan": 1798765836,
     "scan_started_at": 0
   },
   "other_events": {
