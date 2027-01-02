@@ -1,8 +1,8 @@
 {
   "master": {
-    "offset": 14400,
+    "offset": 15600,
     "cycle_started_at": "2027-01-02 07:37:35",
-    "cycle_pages": 720,
+    "cycle_pages": 780,
     "last_completed_at": "2027-01-02 06:37:37",
     "last_cycle_total": 21182
   },
